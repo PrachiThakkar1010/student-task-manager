@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1>Student Task Manager</h1>
+            <p class="subtitle">Keep track of your assignments, homework, and study goals</p>
+        </header>
+
+        <!-- Task Input Form -->
+        <form id="task-form" class="task-form">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Enter a new task (e.g., Finish Math homework)..." 
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="add-task-btn">Add Task</button>
+        </form>
+
+        <!-- Task List Container -->
+        <section class="task-list-section">
+            <div id="empty-state" class="empty-state">
+                <p>No tasks yet! Add your first task above.</p>
+            </div>
+            <ul id="task-list" class="task-list"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
